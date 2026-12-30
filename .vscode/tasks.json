@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Validate AI SDLC workspace",
+      "type": "shell",
+      "command": "python tools/validate_workspace.py --strict",
+      "problemMatcher": []
+    }
+  ]
+}
