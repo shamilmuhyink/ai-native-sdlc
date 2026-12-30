@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.vscode/*.local.json
+.env
+.env.*
+!.env.example
+*.log
+.pytest_cache/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+coverage/
